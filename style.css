@@ -1,0 +1,10 @@
+body { margin: 0; background: #fff6ea; color: #2b2233; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 22px 60px; }
+.logo { display: block; width: 160px; height: 160px; border-radius: 50%; margin: 0 auto 12px; object-fit: cover; }
+h1 { margin: 0 0 6px; font-size: 2rem; text-align: center; }
+main > p:first-child + h1, h1 + .date { text-align: left; }
+h2 { margin-top: 1.8em; font-size: 1.2rem; }
+.lead { text-align: center; font-size: 1.15rem; color: #c2562d; margin-top: 0; }
+.date { color: #7a6f80; font-size: .9rem; }
+nav, .contact { text-align: center; margin-top: 2em; }
+a { color: #c2562d; }
